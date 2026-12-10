@@ -1287,10 +1287,37 @@ footer a{color:#A6FF00!important}
       <a class="button download" href="https://discord.gg/Sje8aBZbe" target="_blank" rel="noopener noreferrer">💬 BUSCAR INFORMACIÓN EN DISCORD</a>
     </article>
 
+    <article class="game-detail" id="blasphemous-2-detail" aria-labelledby="blasphemous-2-title">
+      <span class="pixel-badge">METROIDVANIA · ACCIÓN · AVENTURA</span>
+      <h2 id="blasphemous-2-title">Blasphemous 2</h2>
+      <div class="game-gallery" aria-label="Capturas de gameplay de Blasphemous 2">
+        <figure><img src="https://www.nintendo-master.com/fichiers/2023/9/5/2023082823172200-s.jpg" alt="El Penitente se enfrenta a un enemigo en una calle en ruinas" loading="lazy" onerror="this.closest('figure').style.display='none'"><figcaption>Combate en las ruinas de Cvstodia</figcaption></figure>
+        <figure><img src="https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/TNXFMLOJDVELFHZUVJZY4XFBIM.jpg" alt="El Penitente combate contra un jefe en una zona oscura" loading="lazy" onerror="this.closest('figure').style.display='none'"><figcaption>Enfrentamientos contra jefes</figcaption></figure>
+        <figure><img src="https://images.nintendolife.com/screenshots/138293/large.jpg" alt="Escena narrativa de Blasphemous 2 con el Penitente" loading="lazy" onerror="this.closest('figure').style.display='none'"><figcaption>Exploración y encuentros en Cvstodia</figcaption></figure>
+      </div>
+      <div class="spec-grid">
+        <div class="spec"><strong>GÉNERO</strong>Metroidvania · Acción · Aventura</div>
+        <div class="spec"><strong>DESARROLLADOR</strong>The Game Kitchen</div>
+        <div class="spec"><strong>EDITOR</strong>Team17</div>
+        <div class="spec"><strong>AÑO</strong>2023</div>
+        <div class="spec"><strong>PLATAFORMAS ORIGINALES</strong>PC, Nintendo Switch, PlayStation 5 y Xbox Series X|S; luego PS4 y Xbox One</div>
+        <div class="spec"><strong>JUGADORES</strong>1 jugador</div>
+        <div class="spec"><strong>PORT / ESTADO</strong>Versión de PC · estado del port para R36S por confirmar</div>
+        <div class="spec"><strong>COMPATIBILIDAD R36S</strong>Pendiente de verificar</div>
+      </div>
+      <h3>🩸 Sobre el juego</h3>
+      <p>El Penitente despierta en una tierra desconocida y vuelve a quedar atrapado en el ciclo de vida, muerte y resurrección. Explorá un mundo no lineal de inspiración gótica, descubrí secretos, enfrentate a criaturas grotescas y superá intensos combates contra jefes. Elegí entre nuevas armas y habilidades para adaptar tu estilo de combate.</p>
+      <p>Esta ficha corresponde al juego original de PC y consolas. La posibilidad de ejecutarlo mediante un port en R36S y su rendimiento todavía no están confirmados.</p>
+      <a class="button download" href="https://discord.gg/Sje8aBZbe" target="_blank" rel="noopener noreferrer">💬 BUSCAR INFORMACIÓN EN DISCORD</a>
+    </article>
+
 <section id="descargas">
       <section id="ports-library" aria-labelledby="library-title"><h2 class="library-heading" id="library-title">🎮 PORTS DISPONIBLES</h2>
 
 <div class="library-grid">
+        <button class="game-cover" type="button" data-game="blasphemous-2" aria-label="Ver ficha de Blasphemous 2"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2114740/header.jpg" alt="Carátula de Blasphemous 2" loading="lazy" onerror="this.classList.add('image-unavailable')"><span>🩸 BLASPHEMOUS 2 · PORT DE PC · VER FICHA ↗</span></button>
+
+
 
         <button class="game-cover" type="button" data-game="20xx" aria-label="Ver ficha de 20XX"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322110/header.jpg" alt="Carátula de 20XX" loading="lazy" onerror="this.classList.add('image-unavailable')"><span>⚡ 20XX · PORT DE PC · VER FICHA ↗</span></button>
 
@@ -2504,7 +2531,7 @@ footer a{color:#A6FF00!important}
   if (!recentGrid || !library) return;
 
   // Priorizar el juego agregado más recientemente y completar con los siete siguientes.
-  const priorityKeys = ['20xx', '30xx', 'sonic-generations-3ds', 'sonic-lost-world-3ds', 'yoshis-new-island', 'persona-4-golden', 'iron-meat', 'hollow-knight-silksong', 'vampire-survivors', 'tekken-3d-prime-edition', 'super-smash-bros-3ds', 'super-street-fighter-iv-3d', 'wario-land-shake-it', 'shadow-of-the-colossus', 'silent-hill-2', 'crash-twinsanity', 'need-for-speed-hot-pursuit-2'];
+  const priorityKeys = ['blasphemous-2', '20xx', '30xx', 'sonic-generations-3ds', 'sonic-lost-world-3ds', 'yoshis-new-island', 'persona-4-golden', 'iron-meat', 'hollow-knight-silksong', 'vampire-survivors', 'tekken-3d-prime-edition', 'super-smash-bros-3ds', 'super-street-fighter-iv-3d', 'wario-land-shake-it', 'shadow-of-the-colossus', 'silent-hill-2', 'crash-twinsanity', 'need-for-speed-hot-pursuit-2'];
   const allSources = [...library.querySelectorAll('.game-cover[data-game]')];
   const prioritizedSources = priorityKeys
     .map(key => allSources.find(source => source.dataset.game === key))
@@ -3142,6 +3169,7 @@ footer a{color:#A6FF00!important}
 
   // Plataforma de lanzamiento del juego original; en ports basados en versiones específicas se aclara.
   const platforms = {
+    'blasphemous-2-detail': 'PC, Nintendo Switch, PlayStation 5, Xbox Series X|S, PlayStation 4 y Xbox One',
     '20xx-detail': 'PC, PlayStation 4, Nintendo Switch y Xbox One',
     '30xx-detail': 'PC y Nintendo Switch',
     'sonic-lost-world-3ds-detail': 'Nintendo 3DS',
