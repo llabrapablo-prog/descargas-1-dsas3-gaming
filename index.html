@@ -1205,6 +1205,30 @@ footer a{color:#A6FF00!important}
           </div>
     </section>
 
+    <section class="game-detail" id="majoras-mask-detail" aria-labelledby="majoras-mask-title">
+      <span class="pixel-badge">AVENTURA · ACCIÓN · NINTENDO 64</span>
+      <h2 id="majoras-mask-title">The Legend of Zelda: Majora's Mask</h2>
+      <div class="game-gallery" aria-label="Tres capturas de gameplay de Majora's Mask para Nintendo 64">
+        <figure><img src="https://cdn.prod.website-files.com/639281d335ff5f86b30762e7/63bce81a06b2105849b83f0d_majoras-mask.png" alt="Link en el centro de Ciudad Reloj" loading="lazy" onerror="this.closest('figure').style.display='none'"><figcaption>Exploración en Ciudad Reloj</figcaption></figure>
+        <figure><img src="https://gbhbl.files.wordpress.com/2015/09/majoras-mask-the-moon.jpg" alt="La luna amenaza con caer sobre Términa" loading="lazy" onerror="this.closest('figure').style.display='none'"><figcaption>La amenaza de la luna</figcaption></figure>
+        <figure><img src="https://gbhbl.files.wordpress.com/2015/09/majoras-mask-2.png" alt="Link se enfrenta a una criatura en el bosque" loading="lazy" onerror="this.closest('figure').style.display='none'"><figcaption>Combate y exploración</figcaption></figure>
+      </div>
+      <div class="spec-grid">
+        <div class="spec"><strong>GÉNERO</strong>Acción · Aventura</div>
+        <div class="spec"><strong>DESARROLLADOR</strong>Nintendo EAD</div>
+        <div class="spec"><strong>EDITOR</strong>Nintendo</div>
+        <div class="spec"><strong>AÑO</strong>2000</div>
+        <div class="spec"><strong>PLATAFORMAS ORIGINALES</strong>Nintendo 64; también tuvo versiones para GameCube, Wii y Wii U. Remake para Nintendo 3DS (2015).</div>
+        <div class="spec"><strong>JUGADORES</strong>1 jugador</div>
+        <div class="spec"><strong>PORT / ESTADO</strong>Versión original de Nintendo 64</div>
+        <div class="spec"><strong>COMPATIBILIDAD R36S</strong>Pendiente de verificar</div>
+      </div>
+      <h3>🕰️ Sobre el juego</h3>
+      <p>Link llega a la misteriosa tierra de Términa y debe detener la caída de la luna en un ciclo de tres días. Con la ayuda de la Ocarina del Tiempo y distintas máscaras que le permiten transformarse, explora pueblos, mazmorras y secretos para salvar a sus habitantes.</p>
+      <p>Esta ficha corresponde a la versión original de Nintendo 64. El remake de Nintendo 3DS es una edición diferente; la compatibilidad con R36S y clones queda pendiente de verificar.</p>
+      <a class="button download" href="https://discord.gg/Sje8aBZbe" target="_blank" rel="noopener noreferrer">💬 BUSCAR INFORMACIÓN EN DISCORD</a>
+    </section>
+
     <section class="game-detail" id="unmetal-detail" aria-labelledby="unmetal-title">
       <span class="pixel-badge">ACCIÓN · AVENTURA · SIGILO · PC / CONSOLAS</span>
       <h2 id="unmetal-title">UnMetal</h2>
@@ -1339,6 +1363,7 @@ footer a{color:#A6FF00!important}
       <section id="ports-library" aria-labelledby="library-title"><h2 class="library-heading" id="library-title">🎮 PORTS DISPONIBLES</h2>
 
 <div class="library-grid">
+        <button class="game-cover" type="button" data-game="majoras-mask" aria-label="Ver ficha de The Legend of Zelda: Majora's Mask para Nintendo 64"><img src="https://img.ricardostatic.ch/images/17c1f403-7f10-4c78-aebc-352bf2ae1acd/t_1000x750/nintendo-64-n64-zelda-majoras-mask-cib" alt="Carátula de The Legend of Zelda: Majora's Mask para Nintendo 64" loading="lazy" onerror="this.classList.add('image-unavailable')"><span>🕰️ THE LEGEND OF ZELDA: MAJORA'S MASK · N64 · VER FICHA ↗</span></button>
         <button class="game-cover" type="button" data-game="unmetal" aria-label="Ver ficha de UnMetal"><img src="https://image.api.playstation.com/vulcan/ap/rnd/202109/0121/ecJmP1Yj7XtEoZ0YeFMDhM1j.jpg" alt="Carátula de UnMetal" loading="lazy" onerror="this.classList.add('image-unavailable')"><span>🕵️ UNMETAL · ACCIÓN Y SIGILO · VER FICHA ↗</span></button>
         <button class="game-cover" type="button" data-game="blasphemous-2" aria-label="Ver ficha de Blasphemous 2"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2114740/header.jpg" alt="Carátula de Blasphemous 2" loading="lazy" onerror="this.classList.add('image-unavailable')"><span>🩸 BLASPHEMOUS 2 · PORT DE PC · VER FICHA ↗</span></button>
 
@@ -2580,7 +2605,7 @@ footer a{color:#A6FF00!important}
   if (!recentGrid || !library) return;
 
   // Priorizar el juego agregado más recientemente y completar con los siete siguientes.
-  const priorityKeys = ['unmetal', 'silent-hill-3', 'blasphemous-2', '20xx', '30xx', 'sonic-generations-3ds', 'sonic-lost-world-3ds', 'yoshis-new-island', 'persona-4-golden', 'iron-meat', 'hollow-knight-silksong', 'vampire-survivors', 'tekken-3d-prime-edition', 'super-smash-bros-3ds', 'super-street-fighter-iv-3d', 'wario-land-shake-it', 'shadow-of-the-colossus', 'silent-hill-2', 'crash-twinsanity', 'need-for-speed-hot-pursuit-2'];
+  const priorityKeys = ['majoras-mask', 'unmetal', 'silent-hill-3', 'blasphemous-2', '20xx', '30xx', 'sonic-generations-3ds', 'sonic-lost-world-3ds', 'yoshis-new-island', 'persona-4-golden', 'iron-meat', 'hollow-knight-silksong', 'vampire-survivors', 'tekken-3d-prime-edition', 'super-smash-bros-3ds', 'super-street-fighter-iv-3d', 'wario-land-shake-it', 'shadow-of-the-colossus', 'silent-hill-2', 'crash-twinsanity', 'need-for-speed-hot-pursuit-2'];
   const allSources = [...library.querySelectorAll('.game-cover[data-game]')];
   const prioritizedSources = priorityKeys
     .map(key => allSources.find(source => source.dataset.game === key))
@@ -3218,6 +3243,7 @@ footer a{color:#A6FF00!important}
 
   // Plataforma de lanzamiento del juego original; en ports basados en versiones específicas se aclara.
   const platforms = {
+    'majoras-mask-detail': 'Nintendo 64, GameCube, Wii, Wii U y Nintendo 3DS (remake)',
     'unmetal-detail': 'PC, PlayStation 4, Xbox One y Nintendo Switch',
     'blasphemous-2-detail': 'PC, Nintendo Switch, PlayStation 5, Xbox Series X|S, PlayStation 4 y Xbox One',
     '20xx-detail': 'PC, PlayStation 4, Nintendo Switch y Xbox One',
