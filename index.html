@@ -2705,7 +2705,7 @@ footer a{color:#A6FF00!important}
   if (!recentGrid || !library) return;
 
   // Priorizar el juego agregado más recientemente y completar con los siete siguientes.
-  const priorityKeys = ['final-fantasy-x', 'mortal-kombat-9', 'majoras-mask', 'unmetal', 'silent-hill-3', 'blasphemous-2', '20xx', '30xx', 'sonic-generations-3ds', 'sonic-lost-world-3ds', 'yoshis-new-island', 'persona-4-golden', 'iron-meat', 'hollow-knight-silksong', 'vampire-survivors', 'tekken-3d-prime-edition', 'super-smash-bros-3ds', 'super-street-fighter-iv-3d', 'wario-land-shake-it', 'shadow-of-the-colossus', 'silent-hill-2', 'crash-twinsanity', 'need-for-speed-hot-pursuit-2'];
+  const priorityKeys = ['super-mario-sunshine', 'final-fantasy-x', 'mortal-kombat-9', 'majoras-mask', 'unmetal', 'silent-hill-3', 'blasphemous-2', '20xx', '30xx', 'sonic-generations-3ds', 'sonic-lost-world-3ds', 'yoshis-new-island', 'persona-4-golden', 'iron-meat', 'hollow-knight-silksong', 'vampire-survivors', 'tekken-3d-prime-edition', 'super-smash-bros-3ds', 'super-street-fighter-iv-3d', 'wario-land-shake-it', 'shadow-of-the-colossus', 'silent-hill-2', 'crash-twinsanity', 'need-for-speed-hot-pursuit-2'];
   const allSources = [...library.querySelectorAll('.game-cover[data-game]')];
   const prioritizedSources = priorityKeys
     .map(key => allSources.find(source => source.dataset.game === key))
