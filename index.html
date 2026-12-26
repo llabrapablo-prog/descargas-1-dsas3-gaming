@@ -1488,7 +1488,7 @@ footer a{color:#A6FF00!important}
 <section id="descargas">
       <section id="ports-library" aria-labelledby="library-title"><h2 class="library-heading" id="library-title">🎮 PORTS DISPONIBLES</h2>
 
-<div class="library-grid"><button class="game-cover" type="button" data-game="super-mario-sunshine" aria-label="Ver ficha de Super Mario Sunshine para Nintendo GameCube"><img src="https://www.covercentury.com/covers/gamecube/s/gc_supermariosunshine.jpg" alt="Carátula de Super Mario Sunshine para Nintendo GameCube" loading="lazy" onerror="this.classList.add('image-unavailable')"><span>☀️ SUPER MARIO SUNSHINE · GAMECUBE · VER FICHA ↗</span></button>
+<div class="library-grid"><button class="game-cover" type="button" data-game="warcraft-3-frozen-throne" aria-label="Ver ficha de Warcraft III: The Frozen Throne para PC"><img src="https://superretro.com.au/cdn/shop/files/warcraft-iii-the-frozen-throne-pc-43747-603582_800x.jpg?v=1745465627" alt="Carátula de Warcraft III: The Frozen Throne para PC" loading="lazy" onerror="this.closest('button').classList.add('image-unavailable')"><span>🧊 WARCRAFT III: THE FROZEN THRONE · PC · EXPANSIÓN · VER FICHA ↗</span></button><button class="game-cover" type="button" data-game="super-mario-sunshine" aria-label="Ver ficha de Super Mario Sunshine para Nintendo GameCube"><img src="https://www.covercentury.com/covers/gamecube/s/gc_supermariosunshine.jpg" alt="Carátula de Super Mario Sunshine para Nintendo GameCube" loading="lazy" onerror="this.classList.add('image-unavailable')"><span>☀️ SUPER MARIO SUNSHINE · GAMECUBE · VER FICHA ↗</span></button>
 <button class="game-cover" type="button" data-game="luigis-mansion" aria-label="Ver ficha de Luigi's Mansion para Nintendo GameCube"><img src="https://en.wikipedia.org/wiki/Special:FilePath/Lmbox.jpg" alt="Carátula de Luigi's Mansion para Nintendo GameCube" loading="lazy" onerror="this.classList.add('image-unavailable')"><span>👻 LUIGI'S MANSION · GAMECUBE · VER FICHA ↗</span></button>
 <button class="game-cover" type="button" data-game="god-of-war-collection-vol-2" aria-label="Ver ficha de God of War Collection Volumen 2: Chains of Olympus y Ghost of Sparta"><img src="https://cdn.mobygames.com/covers/6343601-god-of-war-chains-of-olympus-psp-front-cover.jpg" alt="Carátula de God of War: Chains of Olympus para PSP, parte de God of War Collection Volumen 2" loading="lazy" onerror="this.classList.add('image-unavailable')"><span>⚔️ GOD OF WAR COLLECTION VOL. 2 · OLYMPUS + GHOST OF SPARTA · VER FICHA ↗</span></button>
 
@@ -1551,7 +1551,7 @@ footer a{color:#A6FF00!important}
 <button class="game-cover" type="button" data-game="contra-shattered-soldier" aria-label="Ver ficha de Contra: Shattered Soldier para PlayStation 2"><img src="https://i.ebayimg.com/images/g/D1sAAeSwFfNoq99W/s-l1200.webp" alt="Carátula de Contra: Shattered Soldier para PlayStation 2" loading="lazy" onerror="this.closest('button').classList.add('image-unavailable')"><span>💥 CONTRA: SHATTERED SOLDIER · PS2 · PORT R36S · VER FICHA ↗</span></button>
 
 
-<button class="game-cover" type="button" data-game="warcraft-3-frozen-throne" aria-label="Ver ficha de Warcraft III: The Frozen Throne para PC"><img src="https://superretro.com.au/cdn/shop/files/warcraft-iii-the-frozen-throne-pc-43747-603582_800x.jpg?v=1745465627" alt="Carátula de Warcraft III: The Frozen Throne para PC" loading="lazy" onerror="this.closest('button').classList.add('image-unavailable')"><span>🧊 WARCRAFT III: THE FROZEN THRONE · PC · EXPANSIÓN · VER FICHA ↗</span></button>
+
 </div><article class="game-detail" id="bloody-roar-3-detail" aria-labelledby="bloody-roar-3-title">
   <span class="pixel-badge">FICHA DEL JUEGO · LUCHA 3D · PLAYSTATION 2</span>
   <h2 id="bloody-roar-3-title">Bloody Roar 3</h2>
@@ -2815,7 +2815,7 @@ footer a{color:#A6FF00!important}
   if (!recentGrid || !library) return;
 
   // Priorizar el juego agregado más recientemente y completar con los siete siguientes.
-  const priorityKeys = ['contra-shattered-soldier', 'bloody-roar-3', 'luigis-mansion', 'super-mario-sunshine', 'final-fantasy-x', 'mortal-kombat-9', 'majoras-mask', 'unmetal', 'silent-hill-3', 'blasphemous-2', '20xx', '30xx', 'sonic-generations-3ds', 'sonic-lost-world-3ds', 'yoshis-new-island', 'persona-4-golden', 'iron-meat', 'hollow-knight-silksong', 'vampire-survivors', 'tekken-3d-prime-edition', 'super-smash-bros-3ds', 'super-street-fighter-iv-3d', 'wario-land-shake-it', 'shadow-of-the-colossus', 'silent-hill-2', 'crash-twinsanity', 'need-for-speed-hot-pursuit-2'];
+  const priorityKeys = ['warcraft-3-frozen-throne', 'contra-shattered-soldier', 'bloody-roar-3', 'luigis-mansion', 'super-mario-sunshine', 'final-fantasy-x', 'mortal-kombat-9', 'majoras-mask', 'unmetal', 'silent-hill-3', 'blasphemous-2', '20xx', '30xx', 'sonic-generations-3ds', 'sonic-lost-world-3ds', 'yoshis-new-island', 'persona-4-golden', 'iron-meat', 'hollow-knight-silksong', 'vampire-survivors', 'tekken-3d-prime-edition', 'super-smash-bros-3ds', 'super-street-fighter-iv-3d', 'wario-land-shake-it', 'shadow-of-the-colossus', 'silent-hill-2', 'crash-twinsanity', 'need-for-speed-hot-pursuit-2'];
   const allSources = [...library.querySelectorAll('.game-cover[data-game]')];
   const prioritizedSources = priorityKeys
     .map(key => allSources.find(source => source.dataset.game === key))
